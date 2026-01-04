@@ -1,18 +1,44 @@
+# 🏦 Customer Churn Analysis Dashboard 
+## Problem Statement
 
-A mid-sized retail bank with 10,000 active customers has started noticing a steady increase in customer attrition over the last 18–24 months. Leadership is concerned because acquiring new customers costs 5–7× more than retaining existing ones — and churned customers also tend to move high-value balances to competitor banks.
+### A mid-sized retail bank with 10,000 active customers has noticed a steady increase in customer attrition over the last few months.
 
-So, the bank’s Customer Analytics & CRM Strategy team has been asked to:
+## ⚙️ Tools & Technologies
 
- identify which customers are leaving
- understand why they are leaving
- highlight which segments are at highest risk
- and recommend retention-focused actions
+### SQL – Data extraction & aggregation
 
- <img width="1257" height="717" alt="image" src="https://github.com/user-attachments/assets/55579572-21e0-4c1a-bc66-4e440b67e8e1" />
+### Excel – Data cleaning, calculations
 
-This dashboard helps senior management and business teams monitor churn in near-real-time and make decisions.
+### Power BI – Interactive dashboard & visualization
 
-🎯** Primary Business Objective**
+ ## Dataset Overview
+
+The dataset contains customer profiles, bank product usage, account activity, and exit behavior.
+
+Each record represents a unique customer.
+
+Field	Meaning
+CustomerId	Unique customer identifier
+Age	Customer age
+Tenure	Years with the bank
+Balance	Account balance
+NumOfProducts	Number of banking products used
+HasCrCard	Credit card ownership
+IsActiveMember	Transaction engagement
+CreditScore	Customer risk score
+Geography	Customer location
+Gender	Male / Female
+EstimatedSalary	Customer income
+Exited	1 = churned, 0 = retained
+
+This dashboard enables senior management and business teams to monitor churn in near-real-time and make data-driven retention decisions.
+
+<img width="1257" height="717" alt="image" src="https://github.com/user-attachments/assets/55579572-21e0-4c1a-bc66-4e440b67e8e1" />
+
+
+<img width="1258" height="705" alt="image" src="https://github.com/user-attachments/assets/f993ef71-ef85-4dc8-a993-57e0bacb7aa1" />
+
+## 🎯 Objective
 
 Reduce annual churn rate and retain profitable customers by:
 
@@ -20,131 +46,77 @@ Detecting risk signals early
 
 Understanding churn drivers
 
-Tracking exit trends
+Tracking exit trends over time
 
 Identifying high-risk customer segments
 
 Supporting targeted retention campaigns
 
-📊 **Dataset Background**
+## 🔍 Key Insights
 
-The dataset represents:
+## Overall Churn Status
 
-Customer Profiles
+Current churn: 2,037 customers
 
-Bank Product Usage
+Retention rate: 79.6%
 
-Account Activity & Tenure
+## Churn Trends Over Time
 
-Credit Card Ownership
+Peaks in November (307 exits), lowest in February (58 exits)
 
-Customer Exit Behavior
+Insight: Seasonal churn patterns suggest influence from fees, competitor products, or service outages
 
-Each record = 1 unique customer
-<img width="1258" height="705" alt="image" src="https://github.com/user-attachments/assets/f993ef71-ef85-4dc8-a993-57e0bacb7aa1" />
-
-
-**Key variables include:**
-
-Field	Meaning
-CustomerId	Unique customer
-Age	Customer age
-Tenure	Years with bank
-Balance	Account balance
-NumOfProducts	Banking products used
-HasCrCard	Credit card status
-IsActiveMember	Transaction engagement
-CreditScore	Risk score
-Geography	Location
-Gender	Male/Female
-EstimatedSalary	Income
-Exited	1 = churned
-
-They answer questions like:
-
-🔍 Key Questions the Dashboard Solves
-1️⃣ “How bad is churn right now?”
-
-They look at:
-
-Total Customers
-
-Active vs Inactive
-
-Exit Customers
-
-Retention Rate
-
-Example insight:
-
-“We currently have 2,037 churned customers, meaning a 79.6% retention rate.”
-
-2️⃣ “Is churn increasing or decreasing over time?”
-
-Using Exit Customers Trend by Month
-
-Example:
-
-“Churn peaks in November (307 exits) and is lowest in February (58 exits).”
-
-Leaders ask:
-
-Did we change fees?
-
-Did a competitor launch a product?
-
-Any service outages?
-
-3️⃣ “Which customer profiles leave the most?”
-
-Example findings:
+## Customer Profiles Most Likely to Churn
 
 Segment	Exit Count
-Credit Card Holders	1424
-Non Credit Card Holders	613
+Credit Card Holders	1,424
+Non-Credit Card Holders	613
 
-This indicates:
+Insight: Owning a credit card does not guarantee loyalty
 
-Customers engaged with credit cards may still churn — meaning product ownership ≠ loyalty.
+## Credit Score vs Churn
 
-4️⃣ “Does Credit Score impact churn?”
+Customers with poor credit scores churn more
 
-Bar chart shows:
+Very good/excellent credit users churn less
 
-Poor credit users churn more
+Actionable insight: Tailor retention strategies by risk score
 
-Very good and excellent churn less
+## Geography-Level Insights
 
-This helps design:
+Some branches/regions exhibit higher churn
 
-✔ risk-based communication
-✔ financial advisory campaigns
-✔ retention thresholds
+Insight: Target retention budget, service audits, and staff training
 
-5️⃣ “Which branch / region is struggling?”
+## High-Risk Customer Profiles
 
-Geography-level views help:
+- Low activity
+- Medium-low credit score
+- More products
+ 
+## Churn is a key concern because:
 
-Allocate retention budget
+Acquiring new customers costs 5–7× more than retaining existing ones.
 
-Audit service issues
+Churned customers often move high-value balances to competitor banks.
 
-Train staff where needed
+The Customer Analytics & CRM Strategy team was tasked to:
 
-6️⃣ “Who should we contact first?”
+Identify which customers are leaving
 
-Risk-based segmentation emerges:
+Understand why they are leaving
 
-⚠️ High-Risk Profiles
+Highlight the highest-risk segments
 
-Low activity
+Recommend retention-focused actions
 
-Medium-low credit score
+## 💡 Recommendations
 
-Few products
-
-Higher age
-
-
+- Early Risk Detection
+- Flag customers with low engagement, low product usage, or poor credit score
+- Trigger automated alerts for CRM team
+- Targeted Retention Campaigns
+- Loyalty incentives for older, high-value customers
+  
 
 
